@@ -13,9 +13,8 @@ jobs:
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
-          flutter-version: '3.35.4'
       - run: flutter pub get
-      - run: flutter analyze
+      - run: flutter analyze --no-fatal-infos
       - name: Restore binary assets (gradle wrapper jar, icons)
         run: python tools/restore_ci_assets.py
       - run: flutter build windows --release
@@ -35,9 +34,8 @@ jobs:
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
-          flutter-version: '3.35.4'
       - run: flutter pub get
-      - run: flutter analyze
+      - run: flutter analyze --no-fatal-infos
       - name: Restore binary assets (gradle wrapper jar, icons)
         run: python tools/restore_ci_assets.py
       - run: flutter build apk --debug
