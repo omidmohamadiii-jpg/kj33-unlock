@@ -1,0 +1,6 @@
+{
+  "name": "KJ33 Unlock",
+  "description": "Diagnostics and unlock utility for the ZLT KJ33 5G CPE modem (Unisoc IVY510). Persian-first RTL & English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
