@@ -1,0 +1,32 @@
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+*.snap
+*.lock
+# (pubspec.lock is intentionally ignored for an app; keep it for reproducibility if you prefer)
+
+# Android
+android/.gradle/
+android/app/build/
+android/local.properties
+**/generated/
+*.keystore
+*.jks
+
+# Windows
+windows/flutter/ephemeral/
+windows/out/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
